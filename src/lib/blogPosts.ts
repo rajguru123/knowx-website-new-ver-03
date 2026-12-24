@@ -31,6 +31,16 @@ export interface BlogPost {
 // ─────────────────────────────────────────────────────────────────────────────
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "beyond-engineering-degree-practical-skills",
+    title: "Beyond the Engineering Degree: Skills Engineers Need",
+    excerpt: "An engineering degree is only the start. See five practical skills that turn graduates into engineers, with real examples from Jaipur, MIT and Erode.",
+    category: "Career & Training",
+    datePublished: "2026-12-24",
+    readingTime: 6,
+    author: "Bhimsen G.V.",
+    tags: ["practical skills for engineering students", "engineering graduate skills gap", "hands-on engineering projects", "engineering internship bangalore"],
+  },
+  {
   slug: "internships-for-ece-students-bangalore",
   title: "Internships for ECE Students: Embedded Systems, IoT, VLSI & Career Guide 2026",
   excerpt: "Complete guide on internships for ECE students in Bangalore — best domains (Embedded AI, IoT, VLSI, PCB Design, Edge AI), skills required, top companies hiring, and how to choose the right internship.",
